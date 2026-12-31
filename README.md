@@ -14,7 +14,7 @@ A responsive, interactive portfolio highlighting my work across **Cloud Computin
 
 ## Screenshots
 
-The following desktop screenshots are captured from the portfolio source in this repository.
+The following desktop screenshots were supplied as portfolio previews and are included here as image assets. The credentials showcase capture is intentionally omitted because that feature and its assets have been removed from this repository version.
 
 <table>
   <tr>
